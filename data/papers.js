@@ -97,7 +97,6 @@ var papers = [
     ],
     year: 2025,
     title: "Defusing leverage: liquidity management and labor contracts",
-    status: "New version",
     links: [
       { label: "SSRN", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4698308" },
       { label: "BoE WP", url: "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2023/defusing-leverage-liquidity-management-and-labor-contracts.pdf" }
