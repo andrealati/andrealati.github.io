@@ -30,7 +30,8 @@ var papers = [
     title: "Who Bears the Markdown?",
     pdf: "https://andrealati.github.io/docs/wp/AADP.pdf",
     links: [
-      { label: "SSRN", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7796918" }
+      { label: "SSRN", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7796918" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2612.11213" }
     ],
     abstract: "We estimate a production function on Portuguese administrative data to measure each worker’s markdown (marginal product over pay) without a wage-setting model. We find that marginal products vary mostly across firms and pay mostly across workers, so markdowns differ widely both within and across employers. Inside the firm, coworker differences account for 39 percent of markdown variance and mainly affect pay distribution rather than output. Across firms, pay is only 2.4 percent higher where the same worker produces 10 percent more, and cutting persistent cross-firm markdown variance by 10 percent raises value added by 4.7 percent. Existing models of monopsony and compensating differentials reproduce only a small share of these costly cross-firm differences.",
     category: "wp"
